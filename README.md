@@ -1,4 +1,4 @@
-## Hi I am Keturah 👋
+## Hi, I am Keturah 👋
 MSc Biotechnology (Bioinformatics) student at GITAM University, India, with a background in Agricultural Science from Uganda.
 
 🔬 **Research interests:** fungal pathogens (*Candida*), fish and animal health, computational drug discovery
